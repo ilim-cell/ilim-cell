@@ -2,9 +2,6 @@
   <img src="https://raw.githubusercontent.com/ilim-cell/ilim-cell/main/ascii.svg" width="72%" alt="ilim-cell"/>
 </p>
 
-> [!WARNING]
-> I'm currently in the process of resigning my commits, starting with webbender. Until then, some commits will be marked as unverified.
-
 <br><br>
 
 <p align="center">
@@ -17,7 +14,7 @@
 
 <br>
 
-<samp>python &nbsp; typescript &nbsp; javascript &nbsp; react &nbsp; html5 &nbsp; css3 &nbsp; vscode &nbsp; git &nbsp; github &nbsp; opencode</samp>
+<samp>python &nbsp; typescript &nbsp; javascript &nbsp; react &nbsp; html5 &nbsp; css3 &nbsp; vscode &nbsp; git &nbsp; github &nbsp; swift</samp>
 
 <br><br>
 
